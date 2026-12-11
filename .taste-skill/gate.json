@@ -1,0 +1,51 @@
+{
+ "start": "2026-12-08T18:48:50.900Z",
+ "round": 0,
+ "idle": 0,
+ "errors": 1,
+ "status": "error",
+ "history": [
+  {
+   "at": "2026-12-08T19:23:27.027Z",
+   "mode": "manual",
+   "status": "error",
+   "fails": 0,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": null,
+  "url": "http://127.0.0.1:8091/vistas/indexTienda.php",
+  "root": null,
+  "kind": "product",
+  "category": "coffee and brewing accessories",
+  "primary": "Order coffee",
+  "rounds": 3,
+  "start": "2026-12-08T18:48:50.900Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "fp": "cbf37a91ad08ac82",
+ "page": "http://127.0.0.1:8091/vistas/indexTienda.php",
+ "found": {
+  "fails": [],
+  "warns": [],
+  "crashed": [
+   "the copy (the page showed no <main>, <section> or <h1> to lint)",
+   "consistency.mjs could not walk 1440, 390",
+   "check.mjs could not run (exit 2: check: timed out)"
+  ],
+  "seconds": {
+   "consistency": 1,
+   "layout": 240
+  }
+ },
+ "open": [],
+ "waived": [],
+ "warnCount": 0,
+ "note": "the copy (the page showed no <main>, <section> or <h1> to lint); consistency.mjs could not walk 1440, 390; check.mjs could not run (exit 2: check: timed out)",
+ "at": "2026-12-08T19:23:27.028Z"
+}

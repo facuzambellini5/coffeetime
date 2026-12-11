@@ -1,0 +1,21 @@
+{
+ "palettes": [],
+ "types": [],
+ "dealt": [
+  "albert",
+  "bricolage",
+  "fraunces"
+ ],
+ "moments": [
+  {
+   "id": "pinned-chapters",
+   "at": "2026-12-08T18:59:01.865Z",
+   "seed": "a4780a8c"
+  },
+  {
+   "id": "word-highlight",
+   "at": "2026-12-08T18:59:08.333Z",
+   "seed": "3af4fbaa"
+  }
+ ]
+}

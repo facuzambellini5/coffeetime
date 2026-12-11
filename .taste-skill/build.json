@@ -1,0 +1,11 @@
+{
+ "page": null,
+ "url": "http://127.0.0.1:8091/vistas/indexTienda.php",
+ "root": null,
+ "kind": "product",
+ "category": "coffee and brewing accessories",
+ "primary": "Order coffee",
+ "rounds": 3,
+ "start": "2026-12-08T18:48:50.900Z",
+ "by": "gate.mjs --start"
+}
