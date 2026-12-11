@@ -459,10 +459,6 @@ body {
   font-weight: 600;
 }
 
-.order-steps li {
-  border-top-color: #d8d5d0;
-}
-
 .order-steps h3 {
   font-family: var(--font-display);
   font-weight: 600;
