@@ -46,7 +46,7 @@ header('Pragma: no-cache');
 
             <form id="searchForm" class="search" role="search" autocomplete="off">
                 <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-                <input type="text" id="storeSearchField" class="search-input" placeholder="Buscar café o accesorios" aria-label="Buscar productos" aria-controls="productsContainer" inputmode="search" enterkeyhint="search" autocomplete="off">
+                <input type="text" id="storeSearchField" class="search-input" maxlength="100" placeholder="Buscar café o accesorios" aria-label="Buscar productos" aria-controls="productsContainer" inputmode="search" enterkeyhint="search" autocomplete="off">
                 <button type="submit" class="search-btn">Buscar</button>
             </form>
 
@@ -63,8 +63,8 @@ header('Pragma: no-cache');
             <div class="hero-inner wrap">
                 <div class="hero-copy">
                     <h1 id="heroTitle">Café para disfrutar<br><em>en casa.</em></h1>
-                    <p class="hero-text">En grano, molido o en cápsulas, con los accesorios para prepararlo a tu gusto.</p>
-                    <a class="hero-cta btn btn--primary js-scroll-catalogo" href="#catalogo">Comprar café <span aria-hidden="true">↘</span></a>
+                    <p class="hero-text">En grano o molido, con los accesorios para prepararlo a tu gusto.</p>
+                    <a class="hero-cta btn btn--primary js-scroll-catalogo" href="#catalogFilters">Comprar café <span aria-hidden="true">↘</span></a>
                 </div>
                 <div class="hero-art" data-enter-media>
                     <img src="../public2/media/hero-stilllife.svg?v=<?php echo @filemtime(__DIR__ . '/../public2/media/hero-stilllife.svg'); ?>" alt="Ilustración de una taza de café y granos sobre una mesa cálida" data-source="illustration" data-subject="taza de café y granos" fetchpriority="high">
@@ -131,7 +131,7 @@ header('Pragma: no-cache');
                     <h2>Elegí tu próximo café</h2>
                     <p>Molido, en grano y accesorios en el catálogo.</p>
                 </div>
-                <a class="btn btn--primary js-scroll-catalogo" href="#catalogo">Comprar café <span aria-hidden="true">↗</span></a>
+                <a class="btn btn--primary js-scroll-catalogo" href="#catalogFilters">Comprar café <span aria-hidden="true">↗</span></a>
             </div>
             <div class="footer-bottom">
                 <a class="footer-wordmark" href="#top">coffeetime</a>
@@ -232,6 +232,7 @@ header('Pragma: no-cache');
     <!-- Scripts -->
     <script type="module" src="../public2/motion/motion.js"></script>
     <script type="module" src="../public2/moments/moments.js"></script>
+    <script type="text/javascript" src="scripts/limitesCampos.js"></script>
     <script type="text/javascript" src="scripts/tienda.js?v=<?php echo @filemtime(__DIR__ . '/scripts/tienda.js'); ?>"></script>
 </body>
 </html>

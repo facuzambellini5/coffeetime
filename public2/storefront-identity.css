@@ -723,8 +723,10 @@ body {
 }
 
 #checkoutForm .form-field {
+  flex: 0 1 auto;
   min-width: 0;
   gap: 4px;
+  margin: 0;
 }
 
 #checkoutForm .form-field label {
@@ -763,13 +765,13 @@ body {
 }
 
 #checkoutForm .form-row {
-  grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: start;
   gap: 10px;
 }
 
 #checkoutForm .form-row--contact {
-  grid-template-columns: minmax(0, 1.3fr) minmax(112px, .7fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 #checkoutForm .form-error {
@@ -797,7 +799,7 @@ body {
 
 #checkoutForm .checkout-summary {
   padding-top: 9px;
-  margin-top: 1px;
+  margin-top: auto;
 }
 
 #checkoutForm .checkout-summary .summary-row.total {
@@ -835,7 +837,7 @@ body {
 }
 
 @media (max-width: 480px) {
-  #checkoutForm .form-row--contact { grid-template-columns: minmax(0, 1.15fr) minmax(105px, .85fr); }
+  #checkoutForm .form-row--contact { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 

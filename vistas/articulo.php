@@ -71,7 +71,7 @@ if ($_SESSION['almacen']==1)
                           </div>
                           <div class="form-group col-lg-6 col-md-6 col-sm-6 col-xs-12">
                             <label>Stock(*):</label>
-                            <input type="number" class="form-control" name="stock" id="stock" required>
+                            <input type="number" class="form-control" name="stock" id="stock" min="0" max="2147483647" step="1" data-maxlength="10" required>
                           </div>
                           <div class="form-group col-lg-6 col-md-6 col-sm-6 col-xs-12">
                             <label>Descripción:</label>
@@ -85,7 +85,7 @@ if ($_SESSION['almacen']==1)
                           </div>
                           <div class="form-group col-lg-6 col-md-6 col-sm-6 col-xs-12">
                             <label>Código:</label>
-                            <input type="text" class="form-control" name="codigo" id="codigo" placeholder="Código Barras">
+                            <input type="text" class="form-control" name="codigo" id="codigo" maxlength="50" placeholder="Código Barras">
                             <button class="btn btn-success" type="button" onclick="generarbarcode()">Generar</button>
                             <button class="btn btn-info" type="button" onclick="imprimir()">Imprimir</button>
                             <div id="print">

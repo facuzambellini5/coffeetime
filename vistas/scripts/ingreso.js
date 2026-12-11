@@ -232,9 +232,9 @@ function agregarDetalle(idarticulo,articulo)
         var fila='<tr class="filas" id="fila'+cont+'">'+
         '<td><button type="button" class="btn btn-danger" onclick="eliminarDetalle('+cont+')">X</button></td>'+
         '<td><input type="hidden" name="idarticulo[]" value="'+idarticulo+'">'+articulo+'</td>'+
-        '<td><input type="number" name="cantidad[]" id="cantidad[]" value="'+cantidad+'"></td>'+
-        '<td><input type="number" name="precio_compra[]" id="precio_compra[]" value="'+precio_compra+'"></td>'+
-        '<td><input type="number" name="precio_venta[]" value="'+precio_venta+'"></td>'+
+        '<td><input type="number" name="cantidad[]" id="cantidad[]" value="'+cantidad+'" min="1" max="2147483647" step="1" data-maxlength="10"></td>'+
+        '<td><input type="number" name="precio_compra[]" id="precio_compra[]" value="'+precio_compra+'" min="0" max="999999999.99" step="0.01" data-maxlength="12"></td>'+
+        '<td><input type="number" name="precio_venta[]" value="'+precio_venta+'" min="0" max="999999999.99" step="0.01" data-maxlength="12"></td>'+
         '<td><span name="subtotal" id="subtotal'+cont+'">'+subtotal+'</span></td>'+
         '<td><button type="button" onclick="modificarSubototales()" class="btn btn-info"><i class="fa fa-refresh"></i></button></td>'+
         '</tr>';

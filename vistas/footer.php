@@ -15,5 +15,6 @@
     <script src="../public/js/bootbox.min.js"></script>
 
     <script src="../public/js/bootstrap-select.min.js"></script>
+    <script src="scripts/limitesCampos.js"></script>
   </body>
 </html>

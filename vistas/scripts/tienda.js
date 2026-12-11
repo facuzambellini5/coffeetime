@@ -1,6 +1,4 @@
-// =====================================================
 // coffeetime - Tienda online de café
-// =====================================================
 
 // Variables globales
 var productos = [];          // Productos de la página actual
@@ -69,7 +67,7 @@ function registrarEventos() {
 
     $(document).on('click', '.js-scroll-catalogo', function (e) {
         e.preventDefault();
-        desplazarACatalogo();
+        desplazarACatalogo('#catalogFilters');
     });
 
     // Filtros
@@ -764,7 +762,7 @@ function renderCarrito() {
                 '<span class="cart-item-unit">' + (item.marca ? escapeHtml(item.marca) + ' · ' : '') + formatoPrecio(item.precio) + ' c/u</span>' +
                 '<div class="qty">' +
                     '<button type="button" data-accion="menos" data-id="' + item.idarticulo + '" aria-label="Restar unidad de ' + escapeHtml(item.nombre) + '">−</button>' +
-                    '<input type="number" class="qty-input" data-id="' + item.idarticulo + '" value="' + item.cantidad + '" min="1"' +
+                    '<input type="number" class="qty-input" data-id="' + item.idarticulo + '" value="' + item.cantidad + '" min="1" data-maxlength="3"' +
                         (item.stock > 0 ? ' max="' + item.stock + '"' : '') + ' aria-label="Cantidad de ' + escapeHtml(item.nombre) + '">' +
                     '<button type="button" data-accion="mas" data-id="' + item.idarticulo + '" aria-label="Sumar unidad de ' + escapeHtml(item.nombre) + '"' + (enMaximo ? ' disabled' : '') + '>+</button>' +
                 '</div>' +
@@ -1010,5 +1008,4 @@ function mostrarPedidoConfirmado(r, nombre, email) {
     mostrarVista('exito');
 }
 
-// =====================================================
 $(document).ready(init);

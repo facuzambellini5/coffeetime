@@ -55,6 +55,7 @@ html {
    input estaba "tapado" y subía la página unos px en cada tecla para mostrar el cursor. */
 #top,
 #catalogo,
+#catalogFilters,
 #pedido {
   scroll-margin-top: 96px;
 }
