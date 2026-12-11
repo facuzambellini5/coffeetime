@@ -957,9 +957,11 @@ a {
 }
 
 .order-steps {
+  --steps-gap: clamp(40px, 4vw, 56px);
+  --step-arrow: 16px;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 28px;
+  gap: var(--steps-gap);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -972,25 +974,20 @@ a {
   border-top: 1px solid var(--line-strong);
 }
 
+/* Flecha entre pasos: trazo fino dibujado con máscara, centrada en el espacio
+   entre columnas y sobre la línea. Decorativa (sin texto, no la lee el lector de pantalla). */
 .order-steps li:not(:last-child)::after {
-  content: "→";
+  content: "";
   position: absolute;
-  top: 0;
-  right: -31px;
-  z-index: 1;
-  width: 34px;
-  height: 34px;
-  display: grid;
-  place-items: center;
-  border: 1px solid var(--accent);
-  border-radius: 50%;
-  color: var(--p-bg);
-  background: var(--accent);
-  font-family: var(--font-display);
-  font-size: 18px;
-  line-height: 1;
-  box-shadow: 0 0 0 5px var(--bg);
+  top: -.5px;
+  left: calc(100% + (var(--steps-gap) - var(--step-arrow)) / 2);
+  width: var(--step-arrow);
+  height: var(--step-arrow);
+  background-color: var(--p-accent);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 8h12M9 3l5 5-5 5'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 8h12M9 3l5 5-5 5'/%3E%3C/svg%3E") center / contain no-repeat;
   transform: translateY(-50%);
+  pointer-events: none;
 }
 
 .order-steps h3 {
@@ -1827,15 +1824,16 @@ a {
   .btn-add { min-height: 44px; padding-inline: 7px; font-size: 12px; }
   .order-section { padding: 64px 0 72px; }
   .mo-wh__text { margin: 20px 0 34px; font-size: clamp(26px, 6vw, 34px); }
-  .order-steps { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .order-steps { --steps-gap: 44px; grid-template-columns: minmax(0, 1fr); }
   .order-steps li { padding-top: 14px; }
+  /* Apila los pasos: la flecha apunta hacia abajo, centrada verticalmente en el
+     espacio entre pasos y alineada al borde izquierdo del contenido (-3px por el
+     margen interno del trazo de la flecha). */
   .order-steps li:not(:last-child)::after {
-    content: "→";
     top: auto;
-    right: auto;
-    bottom: -33px;
-    left: 50%;
-    transform: translateX(-50%) rotate(90deg);
+    bottom: calc(-1 * (var(--steps-gap) + var(--step-arrow)) / 2);
+    left: -3px;
+    transform: rotate(90deg);
   }
   .footer-inner { padding-top: 44px; padding-bottom: 18px; }
   .footer-close { align-items: flex-start; flex-direction: column; gap: 22px; padding-bottom: 36px; }
