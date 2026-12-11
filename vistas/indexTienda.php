@@ -129,7 +129,7 @@ header('Pragma: no-cache');
             <div class="footer-close">
                 <div>
                     <h2>Elegí tu próximo café</h2>
-                    <p>Granos, cápsulas y accesorios en el catálogo.</p>
+                    <p>Molido, en grano y accesorios en el catálogo.</p>
                 </div>
                 <a class="btn btn--primary js-scroll-catalogo" href="#catalogo">Comprar café <span aria-hidden="true">↗</span></a>
             </div>
