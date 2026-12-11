@@ -29,6 +29,10 @@
   --accent: var(--p-accent);
   --accent-dark: #664a36;
   --accent-soft: #eee6de;
+  /* motion.css pinta hover/click del botón primario mezclando --action con el fondo. Sin estas
+     variables el valor era inválido y el botón quedaba transparente (texto ilegible). */
+  --action: var(--p-action);
+  --action-ink: var(--p-action-ink);
   --line: #e7e5e2;
   --line-strong: #d7d4d0;
   --header: #ffffff;
@@ -480,6 +484,11 @@ body {
 }
 
 .footer-close .btn--primary {
+  /* Botón claro sobre footer oscuro: en hover/click motion.css lo mezcla hacia el fondo, que acá
+     es el del footer (no el de la página), así que el botón se apaga un poco en vez de desaparecer. */
+  --action: var(--p-inv-action);
+  --action-ink: var(--p-inv-action-ink);
+  --bg: var(--p-inv-bg);
   border-color: #f7f6f3;
   background: #f7f6f3;
   color: #1d1d1f;
