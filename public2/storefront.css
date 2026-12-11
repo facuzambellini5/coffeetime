@@ -47,8 +47,16 @@
 
 html {
   scroll-behavior: auto;
-  scroll-padding-top: 96px;
   background: var(--bg);
+}
+
+/* Compensa el header sticky solo cuando se salta a un ancla. No se usa scroll-padding-top en
+   <html>: el buscador vive dentro del header sticky, y con ese padding el navegador creía que el
+   input estaba "tapado" y subía la página unos px en cada tecla para mostrar el cursor. */
+#top,
+#catalogo,
+#pedido {
+  scroll-margin-top: 96px;
 }
 
 body.storefront,
